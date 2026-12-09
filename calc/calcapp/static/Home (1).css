@@ -1,0 +1,44 @@
+body
+{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(38, 255, 0);;
+}
+.calculator
+{
+    border: solid rgb(0, 183, 255);
+    border-width: 10px;
+    border-radius: 25px;
+    padding: 35px;
+    width: 220px;
+    text-align: center;
+    background-color: rgb(105, 13, 242);
+}
+input
+{
+    width: 210px;
+    height: 40px;
+    font-size: 22px;
+    text-align: right;
+    border-radius: 8px;
+    border: none;
+    background-color: white;
+}
+button
+{
+    width: 45px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: rgb(8, 233, 222);
+    color: rgb(245, 7, 7);
+    border: none;
+    font-size: 16px;
+}
+button:hover
+{
+    background-color: rgb(212, 13, 47) ;
+}
